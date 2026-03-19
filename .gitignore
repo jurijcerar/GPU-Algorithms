@@ -1,0 +1,18 @@
+# Compiled binaries
+histogram/cuda_impl/cuda
+histogram/thrust_impl/thrust
+rle/cuda_impl/cuda
+rle/thrust_impl/thrust
+sort/cuda_impl/cuda
+sort/thrust_impl/thrust_1
+sort/thrust_impl/thrust_2
+sort/thrust_impl/thrust_3
+
+# Generated test data
+histogram/test/
+rle/test/
+sort/test/
+
+# Python cache
+__pycache__/
+*.pyc
